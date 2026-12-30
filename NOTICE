@@ -1,0 +1,4 @@
+Totem Bar 1.0.2 by Yomna
+https://github.com/Yxmna/totem-bar/tree/888a6ca3467810c54d232ef4b789b4a06f6461f1
+This backport follows LGPL-3.0-only as specified by the upstream Fabric metadata and Modrinth project. The original CC0 file is preserved as LICENSE.upstream.
+Modified 2026-12-30 by JustHari01 for Fabric 1.20.1. Java 17 compatibility, HUD counting and optional configuration fixes. See LICENSE and COPYING.

@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "totembar",
+  "version": "${version}",
+  "name": "Totem Bar (UNOFFICIAL)",
+  "description": "Displays a totem counter above the hunger bar using small icons. Easily keep track of how many Totems of Undying you have at a glance.",
+  "authors": [
+    "Yomna"
+  ],
+  "license": "LGPL-3.0-only",
+  "icon": "assets/totembar/icon.png",
+  "environment": "client",
+  "contact": {
+    "homepage": "https://modrinth.com/project/YchFfhr2",
+    "sources": "https://github.com/JustHari01/Totem-Bar-1.20.1-Fabric-Backport"
+  },
+  "suggests": {
+    "cloth-config2": "*",
+    "modmenu": "*"
+  },
+  "entrypoints": {
+    "modmenu": [
+      "io.github.yxmna.totembar.TotemBarModMenuImpl"
+    ],
+    "client": [
+      "io.github.yxmna.totembar.TotemBarClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.14",
+    "minecraft": "1.20.1",
+    "java": ">=17",
+    "fabric-api": "*"
+  },
+  "contributors": [
+    "JustHari01"
+  ]
+}
